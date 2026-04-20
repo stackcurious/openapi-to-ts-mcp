@@ -1,0 +1,35 @@
+{
+  "name": "@stackcurious/openapi-to-ts-mcp",
+  "version": "0.1.0",
+  "description": "Generate a TypeScript MCP server from any OpenAPI 3.x spec — one command, ready to publish.",
+  "main": "dist/index.js",
+  "bin": {
+    "openapi-to-ts-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "mcp",
+    "openapi",
+    "codegen",
+    "model-context-protocol",
+    "ai-agent"
+  ],
+  "author": "Q <q@getqpro.com>",
+  "license": "MIT",
+  "files": ["dist", "README.md"],
+  "dependencies": {
+    "yaml": "^2.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.17",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
